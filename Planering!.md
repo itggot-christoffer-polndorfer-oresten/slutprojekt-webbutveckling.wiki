@@ -4,7 +4,7 @@
 
 Mitt slutprojekt i Webbutveckling kommer att vara en sida som tillhör en restaurang, den ska innehålla menyn, vägbeskrivning, funktioner för att boka bord och betala. 
 
-# Sidtyper: 
+## Sidtyper: 
 * Startsida (huuvudsida) 
 * Menysida 
 * Sida för bokning av bord 
