@@ -1,9 +1,18 @@
-## Fredag-xx-xx
+## XXXX-xx-xx
 
 ### Vad har jag gjort idag?
 ### Vad har varit svårt?
 ### Vad ska jag göra nästa gång?
 
+
+## Fredag-04-27
+
+### Vad har jag gjort idag?
+Idag har jag i princip färdigställt startsidan (landingview) för desktop samt påbörjat den mobila viewn. Jag har även med hjälp av David fixat till JS som inte fungerade. 
+### Vad har varit svårt?
+Små mindre problem med syntaxe, skriver fel och märker det inte så går allt sönder. JS har jag börjat förstå men det är fortfarande rätt svårt för mig. 
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag försöka mig på att göra färdigt mobilviewn. 
 
 ## Onsdag-04-25
 
