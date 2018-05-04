@@ -4,6 +4,14 @@
 ### Vad har varit svårt?
 ### Vad ska jag göra nästa gång?
 
+## Fredag-05-04
+
+### Vad har jag gjort idag?
+Idag har jag färdigställt start / landingsidan, gjort i ordning både desktop och mobil med en media query så att det fungerar på ett ungefär. Problemet just nu är att vissa regler som inte ska gälla för sidan om den är under 500px gäller ändå, detta händer eftersom att man enbart lägger på regler på dem tidigare, å jag vet vad jag behöver göra föra tt fixa det. 
+### Vad har varit svårt?
+inget har varit speciellt svårt idag, har haft lite problem med centreringar av vissa element. 
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag fixa till detta problem så att sidan ser mer färdigställd ut och fortsätta utveckla de andra sidorna. 
 
 ## Fredag-04-27
 
