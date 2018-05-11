@@ -4,6 +4,15 @@
 ### Vad har varit svårt?
 ### Vad ska jag göra nästa gång?
 
+## Torsdag-05-11
+
+### Vad har jag gjort idag?
+Nu har jag helt och hållet färdigställt landing-sidan, det enda som fattas är länkarna till de än ej andra byggda sidorna, jag har även påbörjat den andra delsidan som är "about us", den har liknande stil men ser fortfarande lite annorlunda ut. Jag bestämde mig även att inte ha mitt "on scroll" JS för mobilview då den komplicerade grejer designmässigt för hamburgar menyn.  
+### Vad har varit svårt?
+Ingenting har varit speciellt svårt, det tar bara väldigt lång tid att ibland göra delar av sidorna då man inte ved vad so  är smidigaste vägen att ta, men detta lär man sig ju med tiden då man får mer erfarenhet av webbutveckling. 
+### Vad ska jag göra nästa gång?
+Eftersom jag nu har fått den grundläggande layouten som alla sidor ska följa klar så är det bara att implementera de mer specifika delarna för varje delsida, detta kommer förhoppningsvis ta kortare tid eftersom det bara är mitt "content" som ska läggas in, det är planen för det kommande sessionerna med webbutvecklare för mig. 
+
 ## Fredag-05-04
 
 ### Vad har jag gjort idag?
