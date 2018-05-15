@@ -4,6 +4,15 @@
 ### Vad har varit svårt?
 ### Vad ska jag göra nästa gång?
 
+## Tisdag-05-15
+
+### Vad har jag gjort idag?
+Idag har jag i princip gjort klart about us sidan för både mobil och desktop, allt var klart tills jag gjorde något skumt och ingenting syns på mobil... snälla hjälp.... aja... jag tror i alla fall att det är mediaquery som spökar för mig just nu. 
+### Vad har varit svårt?
+jadu... det som har varit svårt är att media query skriver över reglerna och jag tror detta är problemet. 
+### Vad ska jag göra nästa gång?
+FIXA ALLT!
+
 ## Torsdag-05-11
 
 ### Vad har jag gjort idag?
