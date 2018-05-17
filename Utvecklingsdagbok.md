@@ -4,6 +4,19 @@
 ### Vad har varit svårt?
 ### Vad ska jag göra nästa gång?
 
+## Torsdag-05-17
+
+### Vad har jag gjort idag?
+Idag har jag påbörjat både "about us" och "drinks" delsidorna, ingen av de är helt klara men dem är i grova drag utlagda som de ska vara. Jag har även bytt bakgrundsbild på min min huvudsida för jag hittade en bättre än. 
+
+Jag har även Photoshopat lite bilder för att de ska passa in, detta innebär att vissa av bilderna är croppad. 
+
+### Vad har varit svårt?
+Har haft mindre problem med CSS då den beter sig som den brukar....
+
+### Vad ska jag göra nästa gång?
+Färdigställa både "about us" och "drinks" sidan sedan påbörja sista sidan "contact". Efter det är det mindre finslipningar som krävs för att få den att se relativt professionellt.  
+
 ## Tisdag-05-15
 
 ### Vad har jag gjort idag?
