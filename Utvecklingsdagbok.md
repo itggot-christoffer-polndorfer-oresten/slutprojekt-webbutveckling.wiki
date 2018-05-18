@@ -4,6 +4,16 @@
 ### Vad har varit svårt?
 ### Vad ska jag göra nästa gång?
 
+## Fredag-05-18
+
+### Vad har jag gjort idag?
+Idag har jag färdigställt "Drinks" sidan för mobil och jag har även halvt färdigställ "drinks" för desktop. 
+### Vad har varit svårt?
+Jag hade lite problem med storleken på vissa bilder då jag istället för att photoshoppa försökte ändra med css, ett stort misstag, slutade med att jag photoshoppade. 
+### Vad ska jag göra nästa gång?
+färdigställa "drinks" för desktop och även påbörja samt färdigställa "contact" sidan.
+
+
 ## Torsdag-05-17
 
 ### Vad har jag gjort idag?
