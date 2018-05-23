@@ -4,6 +4,17 @@
 ### Vad har varit svårt?
 ### Vad ska jag göra nästa gång?
 
+## 2018-05-23
+
+### Vad har jag gjort idag?
+Idag har jag färdigställt drinks sidan för desktop men i processen gick mobilsidan sönder. 
+
+### Vad har varit svårt?
+Jag har haft gigantiska problem med hur jag ska lägga upp och ordna bilderna i just denna sidan, eftersom det är ett visst galleri. Dem ville inte göra som jag ville göra... css... Men tillslut löste jag det. 
+
+### Vad ska jag göra nästa gång?
+Göra klart projektet antar jag...
+
 ## Fredag-05-18
 
 ### Vad har jag gjort idag?
