@@ -1,8 +1,10 @@
-## XXXX-xx-xx
+## Fredag-05-25
 
 ### Vad har jag gjort idag?
+Idag har jag färdigställt mitt slutprojekt, det innebär att alla de fyra olika delsidorna nu är färdigställda och fungerar som det ska på både mobil och desktop. Jag har även spelat in en film som visar upp sidan där jag pratar lite om den. 
+
 ### Vad har varit svårt?
-### Vad ska jag göra nästa gång?
+Den sista tiden har varit svårt då man saknat motivation och webbutveckling tar sån tid. Jag hade lite problem idag med hur mediaquerien placerade grejer för mobil när den enbart skulle placera dem för desktop men jag tror att den är mer av den mänskliga faktor bakom det. 
 
 ## 2018-05-23
 
